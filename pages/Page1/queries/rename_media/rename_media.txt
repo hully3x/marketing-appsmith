@@ -1,0 +1,3 @@
+{
+  "new_name": "{{this.params.new_name}}"
+}

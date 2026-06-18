@@ -1,0 +1,3 @@
+{
+  "new_topic_id": {{this.params.new_topic_id}}
+}
